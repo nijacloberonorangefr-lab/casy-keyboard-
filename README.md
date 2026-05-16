@@ -1,0 +1,1 @@
+ce script chance les touche apuyer avec une chance de 15% de le faire. qui modifiable.
